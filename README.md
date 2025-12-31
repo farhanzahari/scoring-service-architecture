@@ -3,8 +3,8 @@
 
 Apart from the essentials, this service(s) provides endpoints with these purposes:
 
-1. Shows the top 10 user score's in realtime. (Server Sent Events)
-2. Update user score. (POST)
+1. Shows the top 10 user score's in realtime using Server Sent Events.
+2. Update user score (GET/POST).
 
 The service also implement authorisation so that request owner can only exercise what their roles permit.
 
